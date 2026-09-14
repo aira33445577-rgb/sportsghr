@@ -27,3 +27,7 @@ https://www.sportsghar.com/collections/pre-owned-nike-p-6000
 # puma womens running trainers
 
 https://www.sportsghar.com/products/puma-future-rider-twofold-womens-trainers
+
+# Pre-Owned Nike Air Max 95
+
+https://www.sportsghar.com/collections/pre-owned-nike-air-max-95
